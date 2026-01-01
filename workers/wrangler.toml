@@ -1,0 +1,13 @@
+name = "bookmark-brain-worker"
+main = "./src/index.js"
+compatibility_date = "2026-01-01"
+
+type = "javascript"
+
+[vars]
+# No secrets here; set AI keys and other secrets in the Cloudflare dashboard or via `wrangler secret put`
+
+[d1_databases]
+bindings = [
+  { name = "DB", database_name = "bookmark_brain_db" }
+]
